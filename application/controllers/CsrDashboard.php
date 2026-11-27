@@ -1,0 +1,226 @@
+<?php
+defined('BASEPATH') or exit('Not direct script access allowed');
+class CsrDashboard extends MY_Controller
+{
+
+
+    public function __construct()
+    {
+        parent::__Construct();
+        if (!$this->session->userdata('cv_user_id')) {
+            redirect('login');
+        }
+        $this->load->model('CustomMdl');
+        $this->load->model('PMISModel');
+        isUserLoggedIn();
+    }
+
+    public function index()
+    {
+        $data['title'] = 'Progress Summary';
+        $this->load->view('csr-dashboard/index', $data);
+    }
+
+      public function additemsrequest()
+    {
+        $data['title'] = 'Progress Summary';
+        $this->load->view('csr-dashboard/additemsrequest', $data);
+    }
+
+     public function addsponsor()
+    {
+        $data['title'] = 'Progress Summary';
+        $this->load->view('csr-dashboard/addsponsor', $data);
+    }
+
+     public function addcommitment()
+    {
+        $data['title'] = 'Progress Summary';
+        $this->load->view('csr-dashboard/addcommitment', $data);
+    }
+
+     public function updatecommitment()
+    {
+        $data['title'] = 'Progress Summary';
+        $this->load->view('csr-dashboard/updatecommitment', $data);
+    }
+
+     public function sponsordetails()
+    {
+        $data['title'] = 'Progress Summary';
+        $this->load->view('csr-dashboard/sponsordetails', $data);
+    }
+
+    public function progressSummaryAjax()
+    {
+        $delay_type = $this->input->post('delay_type');
+        $user_id = $this->session->userdata('cv_user_id');
+        $condi = "";
+
+        $condi = "";
+
+        if (!empty($delay_type)) {
+            if ($delay_type == "< 10%") {
+                $condi .= " AND ((p.requiredPhysicalPercentage - p.physical_progress) BETWEEN 0 AND 10) ";
+            } elseif ($delay_type == "> 10%") {
+                $condi .= " AND ((p.requiredPhysicalPercentage - p.physical_progress) > 10) ";
+            }
+
+            $condi .= " AND p.work_order_issued = 1";
+
+            // ✅ Only plan_ready = Yes
+            $condi .= " AND EXISTS (
+                        SELECT 1 
+                        FROM tbl_project_task t 
+                        WHERE t.project_id = p.project_id 
+                        AND t.task_delete_status = 'no'
+                    )";
+        }
+        $data['title'] = 'Progress Summary';
+        $data['projectsData'] = $this->getProjectData($user_id, $condi);
+        $html = $this->load->view('ProgressSummary/ProgressSummaryAjax', $data, true);
+        echo $html;
+    }
+
+
+    public function getProjectData($user_id, $condi = '')
+    {
+
+        $sql = "
+          SELECT p.project_id,
+          p.project_department_id,
+          a.agency_name as department_name,
+          b.agency_name as agency_name,
+          p.project_title as title,
+          p.project_title_hi as title_hi,
+          ROUND(p.proposed_tentative_cost / 10000000, 2) AS total_cost, 
+          p.mantri_approval_date,
+            CASE 
+                WHEN p.mantri_approval = 1 THEN 'Yes'
+                WHEN p.mantri_approval = 2 THEN 'No'
+                WHEN p.mantri_approval = 3 THEN 'Pending'
+                ELSE ''
+            END AS mantri_approval_status,
+          p.mantri_approval,
+          p.mantri_sanctioned_amount,
+        ROUND(p.mantri_sanctioned_amount / 10000000, 2) AS mantri_total_cost,
+         CASE 
+            WHEN p.tender_published = 1 THEN 'Yes' 
+            ELSE 'No' 
+        END AS tender_published_status,
+
+        CASE 
+            WHEN p.work_order_issued = 1 THEN 'Yes' 
+            ELSE 'No' 
+        END AS work_order_issued_status,
+         DATEDIFF(CURDATE(), p.work_order_issued_date) as work_order_issued_days,
+          p.technical_sanction_date,
+          p.agreement_amount,
+          ROUND(p.agreement_amount / 10000000, 2) AS agreement_amounts,
+          DATEDIFF(CURDATE(), p.technical_sanction_date) as technical_sanction_day,
+          p.technical_sanction_amount,
+          ROUND(p.technical_sanction_amount / 10000000, 2) AS technical_sanction_amounts,
+          p.administrative_sanction_date,
+          DATEDIFF(CURDATE(), p.administrative_sanction_date) as administrative_sanction_day,
+          p.administrative_sanction_amount,
+          ROUND(p.administrative_sanction_amount / 10000000, 2) AS administrative_sanction_amounts,
+          p.work_order_issued_date,
+          DATEDIFF(CURDATE(),p.work_order_issued_date) as work_order_issued_day,
+          p.project_completion_date,
+          DATEDIFF(CURDATE(),p.project_completion_date) as project_completion_day,
+          p.expected_completion_date,
+          p.calculated_actual_end_date,
+          p.fund_disbursed,
+          ROUND(p.fund_disbursed / 10000000, 2) AS fund_disbursed_amount,
+          DATEDIFF(CURDATE(),p.expected_completion_date) as expected_completion_day,
+          p.physical_progress as actual_physical_progress, 
+          p.requiredPhysicalPercentage as expected_physical_progress,
+          p.loi_date,
+          DATEDIFF(CURDATE(),p.loi_date) as loi_day,
+          p.agreement_date,
+          DATEDIFF(CURDATE(),p.agreement_date) as agreement_day,
+          p.pro_completion_date,
+          DATEDIFF(CURDATE(),p.pro_completion_date) as pro_completion_day,
+          p.tender_published_date,
+          DATEDIFF(CURDATE(),p.tender_published_date) as tender_published_day,
+          count(tender_call.project_id) as tender_call,
+          p.technical_evaluation,
+          p.technical_evaluation_date,
+          DATEDIFF(CURDATE(),p.technical_evaluation_date) as technical_evaluation_day,
+          p.financial_evaluation,
+          p.financial_evaluation_date,
+          DATEDIFF(CURDATE(),p.financial_evaluation_date) as financial_evaluation_day,
+
+          p.tender_successful,
+          
+          p.land_acquisition_req,
+          p.land_acquisition_status,
+          p.land_type,
+          p.land_description,
+          p.land_area,
+          p.land_acquisition_amount,
+          p.land_compensation_amount,
+          p.la_progress,
+          p.financial_progress,
+          remark.project_remark AS latest_remark,
+          remark.creator_name AS remark_by,
+          remark.created_date AS remark_date,
+          ROUND(IFNULL(d_agg.simhasth_sanctioned, 0) / 10000000, 2) AS simhasth_cost,
+            ROUND(IFNULL(d_agg.dept_sanctioned, 0) / 10000000, 2) AS department_cost, 
+            ROUND(IFNULL(d_agg.pp_sanctioned, 0) / 10000000, 2) AS pp_cost,
+            ROUND((IFNULL(d_agg.simhasth_sanctioned, 0) +  IFNULL(d_agg.dept_sanctioned, 0) +  IFNULL(d_agg.pp_sanctioned, 0)) / 10000000, 2) AS total_cost,
+          Max(CASE 
+                  WHEN dam.agency_id = 223 THEN 'simhasth'
+                  WHEN dam.agency_id = p.project_department_id OR dam.agency_id = 258 THEN 'departmental'
+                  ELSE 'ppp'
+              END ) AS agency_category,
+          p.dpr_status,
+          p.financial_sanction,
+          p.agreement_amount,
+          ROUND(p.agreement_amount / 10000000, 2) AS agreement_amounts,
+          p.technical_sanction,
+          p.administrative_sanction,
+          p.tender_published,
+          p.loi_issued,
+          p.agreement_signed,
+          p.work_order_issued,
+          CASE  WHEN EXISTS ( SELECT 1  FROM tbl_project_task t   WHERE t.project_id = p.project_id  AND t.task_delete_status = 'no' ) THEN 'Yes' ELSE 'No'END AS plan_ready
+          FROM tbl_project p
+          JOIN tbl_user_project up ON up.project_id= p.project_id
+          JOIN  tbl_agency b ON b.agency_id=p.executing_agency_id
+          JOIN  tbl_agency a ON a.agency_id=p.project_department_id
+          Left JOIN tbl_project_donar_agency_mapping dam ON dam.project_id =p.project_id
+          Left JOIN tbl_project_add_new_call tender_call ON tender_call.project_id =p.project_id
+          LEFT JOIN (
+              SELECT r1.fk_project_id, r1.project_remark, u.user_full_name AS creator_name,r1.created_date as created_date
+              FROM tbl_project_remark r1
+              LEFT JOIN tbl_user u ON u.user_id = r1.created_by
+              WHERE r1.id = (
+                  SELECT MAX(r2.id) 
+                  FROM tbl_project_remark r2 
+                  WHERE r2.fk_project_id = r1.fk_project_id
+              )
+          )remark ON remark.fk_project_id = p.project_id
+          LEFT JOIN (
+              SELECT 
+                  dam.project_id, 
+                  SUM(CASE WHEN dam.agency_id = 223 THEN dam.fund_sanctioned_amount ELSE 0 END) AS simhasth_sanctioned,
+                  SUM(CASE WHEN dam.agency_id = p_inner.project_department_id  OR dam.agency_id=258 THEN dam.fund_sanctioned_amount ELSE 0 END) AS dept_sanctioned,
+                  SUM(CASE WHEN dam.agency_id NOT IN (223, p_inner.project_department_id,258) THEN dam.fund_sanctioned_amount ELSE 0 END) AS pp_sanctioned
+              FROM tbl_project_donar_agency_mapping dam
+              JOIN tbl_project p_inner ON p_inner.project_id = dam.project_id 
+              GROUP BY dam.project_id
+          ) d_agg ON d_agg.project_id = p.project_id
+          WHERE  p.is_deleted = 0            
+            
+            AND p.project_status = 1
+            AND up.user_id = {$user_id} 
+            AND up.allowed_status = 1
+            $condi
+          GROUP BY p.project_id
+          ";
+        //    echo $sql;die;
+
+        return  $this->CustomMdl->rawQueryObject($sql);
+    }
+}

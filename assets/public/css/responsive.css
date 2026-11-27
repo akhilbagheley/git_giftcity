@@ -1,0 +1,194 @@
+@media only screen and (max-width: 991px) {
+	.mobileNavMenu{
+    padding: 6px 0 !important;
+}
+.mobileMenuTab{
+    display: block;
+}
+.webMenuTab{
+	display: none !important;
+}
+}	
+
+ @media only screen and (max-width: 768px){
+      #AjaxtaskList  .col-md-4 {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 33.33333%;
+    flex: 0 0 33.33333%;
+    max-width: 33.33333%;
+}
+
+#AjaxtaskList .fix-width.pull-right{min-width: 80px !important}
+
+        #AjaxtaskList{overflow: scroll;}
+        #AjaxtaskList .list-group{width: 1100px;}
+       #AjaxtaskList .col-md-1 {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 8.33333%;
+    flex: 0 0 8.33333%;
+    max-width: 8.33333%;
+}
+
+
+       #AjaxtaskList .col-md-2 {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 16.66667%;
+    flex: 0 0 16.66667%;
+    max-width: 16.66667%;
+}
+
+#AjaxtaskList .col-md-3 {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 25%;
+    flex: 0 0 25%;
+    max-width: 25%;
+}
+
+#AjaxtaskList .card.alert i {
+    padding-left: 5px;
+}
+      }
+
+@media only screen and (max-width: 767px) {
+	.width-20{
+		width: 100%;
+	}
+	.filter_products_list li{
+		width: 100%;
+	}
+	.filter_products_list li .search_btn{
+		/*width: 100%;*/
+		display: block;
+	}
+	.page-title-box.d-flex{
+		display: block !important;
+    text-align: center;
+	}
+	.page-title-box h4{
+		    margin-bottom: 10px !important;
+	}
+}
+@media only screen and (max-width: 375px) {
+	.treeview__level-btns{
+		margin-left: 0 !important;
+	}
+	.treeview__level .abc .btn-default{
+		    margin-left: 5px !important;
+		        padding: 4px 5px !important;
+	}
+	}
+/*@media only screen and (max-width: 1024px) {
+	.rightside_form .form-items{
+		padding: 30px 20px;
+	}
+	.rightside_form {
+		height: 590px;
+	}
+	.leftside_img {
+		height: 590px;
+	}
+	.dashboard__menu .left-menu .nav-item{
+		min-width: 240px;
+	}
+	.profile_tab .nav-tabs .nav-item {
+		padding: 9px 56px;
+	}
+}
+@media only screen and (max-width: 991px) {
+	.rightside_form{
+		height: 620px;
+	}
+	.leftside_img {
+		height: 620px;
+	}
+	#topItemsSlider .stat-container .stat-count{
+		width: 78% !important;
+	}
+	#topItemsSlider .stat-container .stat-title{
+		margin-top: 8px !important;
+		font-size: 12px;
+	}
+	.bookingStatus{
+		width: 100%;
+		text-align: right;
+	}
+	.ma5menu__toggle.btn.btn-raised.btn-primary.button_toggle_menu{
+		background-color: #e16552 !important;
+	}
+	.tab_menu .nav-tabs .nav-item {
+		padding: 9px 20px;
+	}
+	.onoffswitch-inner:before{
+		text-align: left;
+	}
+	.profile_tab .nav-tabs .nav-item {
+		padding: 9px 26px;
+	}
+}
+@media only screen and (max-width: 767px) {
+	.rightside_form{
+		height: auto;
+	}
+	.leftside_img {
+		height: auto;
+	}
+	#topItemsSlider .stat-container .stat-count{
+		width: 76% !important;
+	}
+	#topItemsSlider .stat-container .stat-title{
+		margin-top: 0 !important;
+		font-size: 13px;
+	}
+	#topItemsSlider .stat-container{
+		min-height: 58px;
+	}
+	#topItemsSlider2 .stat_other{
+		width: 88%;
+	}
+	#viewRecievedBooking #listCustomerTable thead, #viewRecievedBooking #listCustomerTable tbody{
+		width: 100%;
+		display: inline-table;
+	}
+	#addCategory #listCustomerTable thead, #addCategory #listCustomerTable tbody{
+		width: 100%;
+		display: inline-table;
+	}
+	.profile_tab .nav-tabs .nav-item {
+		padding: 9px 60px;
+	}
+}
+@media only screen and (max-width: 575px) {
+	#topItemsSlider2 .stat_other{
+		width: 100%;
+	}
+	.copy-right .copyrigh__text, .copy-right .copyrigh__text{
+		text-align: center !important;
+	}
+}
+@media only screen and (max-width: 480px) {
+	#topItemsSlider .stat-container .stat-count {
+		width: 74% !important;
+	}	
+}
+@media only screen and (max-width: 411px){
+	.rightside_form .form-items {
+		padding: 30px 15px;
+	}
+	#topItemsSlider2 .stat_other {
+		width: 100%;
+		min-height: 50px;
+	}
+	.profile_tab .nav-tabs .nav-item {
+		padding: 9px 28px;
+	}
+}
+@media only screen and (max-width: 360px){
+	.profile_tab .nav-tabs .nav-item {
+		padding: 9px 15px;
+	}
+}
+@media only screen and (max-width: 320px){
+	.profile_tab .nav-tabs .nav-item {
+		padding: 9px 5px;
+	}
+}*/

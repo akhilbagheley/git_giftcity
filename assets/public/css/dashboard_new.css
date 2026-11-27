@@ -1,0 +1,224 @@
+.welcome {
+    color: white;
+    text-align: center;
+    margin-bottom: 0px;
+    margin-top: 15px;
+}
+.divbox {
+    display: flex;
+    padding: 8px;
+}
+.box1 {
+    background: #d2dfff;
+    box-shadow: 1px 1px 10px 1px #002160;
+}
+
+.box1 {
+       width: 82px;
+    border: 1px solid #d2dfff;;
+    border-radius: 10px;
+    text-align: center;
+    padding: 7px;
+    margin: 3px;
+    cursor: pointer;
+}
+.box1 label {
+    color:#000;
+    font-size: 10px;
+    height: 40px;
+}
+label {
+    font-weight: 500;
+}
+.box1 p.count {
+    font-size: 29px;
+    color:#6a0d0c;
+    font-weight: 800;
+    margin-bottom: 0px !important;
+}
+.Left-1{
+       background: #002160 !important;
+    color: #ffffff !important;
+}
+#currentmonth i {
+    font-size: 12px!important;
+    cursor: pointer!important;
+    color: white!important;
+    width: 25px!important;
+    border-radius: 20px!important;
+    padding: 0!important;
+    margin-top: 2px!important;
+    background: #6a0d0c!important;
+    height: 14px!important;
+    line-height: 13px!important;
+}
+.item.activecalendardate1.activecalendardate span.day{
+    background: #6a0d0c!important;
+}
+button.btnActivitytype {
+    border: 2px solid #6a0d0c;
+    border-radius: 10px;
+    background: white;
+    position: absolute;
+    top: 7px;
+    left: 38%;
+    padding: 0px 20px 0px 20px;
+    font-size: 12px;
+    font-weight: 800;
+}
+.buttonhr {
+    background: #6a0d0c;
+    opacity: 1;
+    height: 1px;
+    margin-bottom: 0px;
+    margin-top: 20px;
+}
+button:not(:disabled){
+    color: black !important
+}
+#projectselect {
+    background: #666666;
+    /* padding: 0px 20px 0px 40px; */
+    color: white;
+    font-size: 11px;
+    border-radius: 5px;
+    width: 60%;
+    text-align: center;
+}
+.project_body {
+    background-color: #6a0d0c!important;
+}
+p.count {
+    font-size: 20px;
+    color: #fccb06;
+    text-align: center;
+    font-weight: 800;
+    margin-bottom: 0px;
+}
+p.lable {
+    color: white;
+    margin-bottom: 0px;
+    line-height: 27px;
+    font-size: 12px;
+}
+.card.Suvidha_1 {
+    border-radius: 0px 0px 10px 10px!important;
+    margin: 0 auto!important;
+    margin-top: -7px!important;
+}
+.project {
+    color: white!important;
+    padding: 11px!important;
+    font-size: 15px !important;
+}
+.p_d {
+    padding: 9px;
+}
+.line_ma {
+    line-height: 16px !important;
+}
+.social_meadia {
+    bottom: 15%;
+    right: 0%;
+    position: fixed;
+}
+.social_meadia ul {
+    transform: translate(85px, 0);
+}
+.social_meadia ul li {
+    display: block;
+    margin: 5px;
+    background: rgba(0, 0, 0, 0.36);
+    text-align: right;
+    padding: 5px;
+    -webkit-border-radius: 0 30px 30px 0;
+    -moz-border-radius: 0 30px 30px 0;
+    border-radius: 30px 0px 0px 30px;
+    -webkit-transition: all 1s;
+    -moz-transition: all 1s;
+    -ms-transition: all 1s;
+    -o-transition: all 1s;
+    transition: all 1s;
+}
+.social_meadia ul li {
+    list-style: none;
+}
+.social_meadia ul li img {
+    width: 35px;
+}
+.social_meadia ul li:hover {
+    transition: all .5s;
+    transform: translate(-79px, 0);
+    background: rgb(60 4 71);
+}
+section.footer_button {
+    bottom: 0px;
+    right: 0%;
+    position: fixed;
+    z-index: 9;
+}
+.button_type {
+    background: #6a0d0c;
+    padding: 19px;
+    border-radius: 23px 0px 0px 0px;
+    cursor: pointer;
+    box-shadow: -5px -1px 9px 0px #000000;
+}
+.icon {
+    position: relative;
+    margin: 0 auto;
+    text-align: center;
+}
+.icon img {
+    width: 30px;
+    margin: 0 auto;
+}
+.footer_button label {
+    color: white;
+    text-align: center;
+    font-size: 10px;
+    cursor: pointer;
+}
+.Right_Sec {
+    margin-top: -45px!important;
+}
+.Recent_popup {
+    top: 22%;
+    right: 0%;
+    position: fixed;
+    background: white;
+    z-index: 999;
+    width: 380px;
+    height: 100vh;
+    box-shadow: 7px 6px 12px 8px;
+}
+.Recent_popup .card-header {
+    background: #6a0d0c;
+    color: white;
+    text-align: center;
+    border-bottom: 2px dotted white;
+    padding: 6px;
+}
+.close_icon {
+    position: relative;
+    margin-bottom: 0px;
+    cursor: pointer;
+}
+.close_icon .fa.fa-times {
+    position: absolute;
+    top: -28px;
+    right: -8px;
+    border-radius: 50%;
+    font-size: 13px;
+}
+.topnav {
+    z-index: 999999999 !important;
+}
+.card.Social.socialFortwitter{
+    height: 235px;
+    overflow: scroll;
+    overflow-x: hidden;
+    margin-bottom: 10px;
+}
+.r-poiln3{font-size: 10px;
+}

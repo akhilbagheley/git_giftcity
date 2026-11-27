@@ -1,0 +1,126 @@
+.card-box-filter {
+    background: #002160;;
+    border-radius: 7px;
+
+    .fa {
+        position: absolute;
+        top: 11px;
+        right: 11px;
+        color: #999;
+        z-index: 10;
+    }
+    
+}
+.btn-custom {
+    background: #ff9f00 !important;
+    &:hover{
+        background: #d68502 !important;
+    }
+}
+.overflow-x-scroll{
+    overflow-x:scroll;
+    max-width: 700px !important;
+    &::-webkit-scrollbar {
+        width: 6px;  /* vertical scrollbar */
+        height: 6px; /* horizontal scrollbar */
+    }
+    
+}
+.dash-tabs {
+    border-bottom: 0px !important;
+    .nav-link{
+        background: #f2f2f2 !important;
+        margin-right: 8px;
+        &.active{
+            background: #6a0d0c !important;
+            color: #fff !important;
+            border-color: #6a0d0c !important;
+        }
+    } 
+}
+#project_dashboard_length{
+    display: none;
+}
+.hover-listing .listing{
+    &:hover{
+        background: #f2f2f2 !important;
+        transition: background 0.3s ease;
+    }
+}
+.listing{
+    cursor: pointer;
+}
+.card-box {
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 25%);
+    border-radius: 4px;
+    overflow: hidden;
+
+    .card-box-header {
+        background: #002160;
+        padding: 10px;
+        text-align: left !important;
+
+        h4 {
+            font-size: 16px;
+            color: #fff;
+            font-weight: 500;
+            margin-bottom: 0px;
+        }
+    }
+
+    .card-box-content {
+        padding: 15px;
+        background: #fff;
+        .card-box-title{
+            font-size: 15px;
+            color: #333;
+            font-weight: 500;
+            display: block;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .card {
+            text-align: center;
+            span {
+                font-size: 15px;
+                color: #333;
+                font-weight: 500;
+                display: block;
+                margin-bottom: 10px;
+            }
+
+            h6 {
+                font-size: 24px;
+                color: #333;
+                font-weight: 600;
+                margin-bottom: 0px
+            }
+            h5 {
+                font-size: 20px;
+                color: #6a0d0c;
+                font-weight: 600;
+                margin-bottom: 0px
+            }
+        }
+    }
+}
+.PopupTable{
+    // text-align: center;
+    thead th:first-child{
+        width: 6% !important;
+        text-align: center;
+    }
+    tbody td:first-child{
+        text-align: center;
+    }
+} 
+.cursor{
+    cursor: pointer;
+}
+.scroll-width{
+    overflow-x: scroll;
+    &::-webkit-scrollbar {
+        width: 6px;  /* vertical scrollbar */
+        height: 6px; /* horizontal scrollbar */
+    }
+}

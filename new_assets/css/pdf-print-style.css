@@ -1,0 +1,232 @@
+.print-pdf-header {
+    background: var(--bg-gradient);
+    padding: 10px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 6px 16px rgba(79, 70, 229, 0.25);
+    width: 100%;
+    max-width: 100%;
+}
+
+.daily-status-reports {
+    background: #f2f2f2;
+}
+
+.pdf-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pdf-logo>img {
+    max-width: 75px;
+}
+
+.print-header-text {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 0;
+    color: var(--white);
+}
+
+.print-sub-header {
+    display: block;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 4px;
+}
+
+.table-grid-view .dt-buttons {
+    display: none;
+}
+
+.table-grid-view .vertical-align>tr>th {
+    vertical-align: middle;
+}
+
+.table-grid-view .daily-report-pdf-header tr:not(:last-child) th {
+    background-color: var(--primary);
+}
+
+.table-grid-view .daily-report-pdf-header tr th {
+    background-color: var(--primary-hover);
+}
+
+.page-content-headerbar .print-page-title {
+    margin-bottom: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+    text-transform: capitalize;
+}
+
+.page-content-headerbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.page-content-headerbar .btn-toolbar .btn {
+    font-size: 12px;
+    font-weight: 400;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.compact-summary-report .table-grid-view .table thead tr th {
+    border-bottom-color: #fff;
+    font-weight: 500;
+    font-size: 9px;
+}
+
+.compact-summary-report .table-grid-view .table thead tr th small {
+    display: inline-block;
+}
+
+.compact-summary-report .table-grid-view .table tbody tr td {
+    border-color: #d4d4d4;
+    font-size: 9px;
+}
+
+.compact-summary-report .table-grid-view .table thead tr th,
+.compact-summary-report .table-grid-view .table tbody tr td {
+    padding: 3px;
+}
+
+.compact-summary-report .table-grid-view .table thead tr th:before,
+.compact-summary-report .table-grid-view .table thead tr th:after {
+    display: none;
+}
+
+.text-wise-status .text-success {
+    color: #85a601 !important;
+}
+
+.text-wise-status {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1px;
+}
+
+.text-wise-status>span {
+    text-wrap: nowrap;
+}
+
+.compact-summary-report .dataTables_wrapper .dataTables_filter {
+    float: left;
+    width: 100%;
+}
+
+.compact-summary-report .dataTables_wrapper .dataTables_filter label {
+    font-weight: 500;
+    font-size: 11px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: #444;
+}
+
+.compact-summary-report .dataTables_filter input[type="search"] {
+    width: 100%;
+    font-size: 10px;
+    font-weight: 400;
+    height: 24px;
+    background: #f2f2f2  !important;
+    border: 1px solid #dedede !important;
+}
+.compact-summary-report .dataTables_filter input[type="search"]:focus{
+    background: #fff  !important;
+    border-color:  #214aab !important;
+}
+.compact-summary-report .days-td {
+    font-size: 9px;
+}
+
+@media(max-width:767.98px) {
+    .compact-summary-report .table-grid-view .table thead tr th {
+        font-size: 8px;
+    }
+
+    .compact-summary-report .table-grid-view .table tbody tr td {
+        font-size: 8px;
+    }
+
+    .pdf-logo>img {
+        max-width: 45px;
+    }
+
+    .print-header-text {
+        font-size: 14px;
+        font-weight: 500;
+
+    }
+
+    .print-sub-header {
+        font-size: 10px;
+        margin-top: 2px;
+    }
+
+    .budget-td .budget-vl {
+        font-size: 8px !important;
+    }
+
+    .td-bg-light-card {
+        padding: 1px !important;
+    }
+
+    .project-dt-td>a {
+        font-size: 8px !important;
+        font-weight: 400 !important;
+    }
+
+    .project-dt-td {
+        max-width: 100px !important;
+        min-width: 100px !important;
+    }
+
+    .td-budget-row:not(:last-child) {
+        margin-bottom: 1px !important;
+    }
+
+    .budget-td.land-area-wrapper {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3px;
+    }
+
+    .budget-label {
+        font-size: 8px !important;
+    }
+
+    .auth-date {
+        font-size: 8px !important;
+    }
+
+    .author-dt-info>span>i {
+        font-size: 9px !important;
+    }
+
+    .page-content-headerbar .print-page-title {
+        font-size: 13px;
+    }
+
+    .page-content-headerbar .btn-toolbar .btn {
+        font-size: 10px;
+        height: 26px;
+    }
+
+}
+
+@media(max-width:576.98px) {
+    .compact-summary-report .table-grid-view .table thead tr th {
+        font-size: 8px;
+    }
+
+    .compact-summary-report .table-grid-view .table tbody tr td {
+        font-size: 8px;
+    }
+}

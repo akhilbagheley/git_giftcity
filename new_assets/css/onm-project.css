@@ -1,0 +1,290 @@
+:root {
+    --onm-navy: #17354d;
+    --onm-teal: #087f6d;
+    --onm-teal-dark: #056455;
+    --onm-text: #263f52;
+    --onm-muted: #677b8b;
+    --onm-line: #d7e1e7;
+    --onm-page: #eef3f5;
+    --onm-panel: #ffffff;
+    --onm-active: #e6f4f0;
+}
+
+#onmProjectPage {
+    min-height: calc(100vh - 180px);
+    padding: 18px 0 24px;
+    background-color: var(--onm-page);
+    background-image:
+        linear-gradient(rgba(255, 255, 255, .55) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .55) 1px, transparent 1px);
+    background-size: 28px 28px;
+}
+
+.onm-page-footer {
+    position: relative;
+    z-index: 1;
+    grid-column: 1 / -1;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 8px 12px;
+    color: #f4f7f8;
+    background: #34434d;
+    font-size: 12px;
+    text-align: center;
+}
+
+#onmProjectPage .onm-page-header {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 0 14px;
+    padding: 0 4px;
+}
+
+#onmProjectPage .onm-page-header h1 {
+    margin: 0;
+    color: var(--onm-navy) !important;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+#onmProjectPage .onm-page-header p {
+    margin: 3px 0 0;
+    color: var(--onm-muted) !important;
+}
+
+#onmProjectWorkspace {
+    display: grid;
+    grid-template-columns: 265px minmax(0, 1fr);
+    grid-template-rows: minmax(500px, auto) auto;
+    overflow: hidden;
+    border: 1px solid #cfdbe2;
+    border-radius: 7px;
+    background: var(--onm-panel);
+    box-shadow: 0 8px 24px rgba(23, 53, 77, .08);
+}
+
+#onmProjectSidebar {
+    position: relative;
+    z-index: 1;
+    padding: 22px 14px;
+    border-right: 1px solid var(--onm-line);
+    background: #f7f9fa;
+}
+
+#onmProjectSidebar .onm-sidebar-title {
+    display: block !important;
+    margin: 0 12px 14px;
+    color: #536b7d !important;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+#onmProjectNav {
+    display: grid;
+    gap: 7px;
+}
+
+#onmProjectNav .onm-nav-button {
+    position: relative;
+    display: flex !important;
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    min-height: 48px;
+    padding: 9px 12px;
+    overflow: visible;
+    border: 1px solid transparent !important;
+    border-radius: 6px;
+    color: #334e62 !important;
+    background: transparent !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.25;
+    text-align: left;
+    box-shadow: none !important;
+    cursor: pointer;
+}
+
+#onmProjectNav .onm-nav-button span {
+    display: inline-block !important;
+    color: inherit !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+#onmProjectNav .onm-nav-button i {
+    display: inline-grid;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border-radius: 5px;
+    color: #60798a !important;
+    background: #e8eef2;
+    font-size: 14px;
+}
+
+#onmProjectNav .onm-nav-button:hover {
+    color: var(--onm-navy) !important;
+    border-color: #d5e0e6 !important;
+    background: #ffffff !important;
+}
+
+#onmProjectNav .onm-nav-button.active {
+    color: var(--onm-teal-dark) !important;
+    border-color: #b9ddd4 !important;
+    background: var(--onm-active) !important;
+}
+
+#onmProjectNav .onm-nav-button.active::before {
+    position: absolute;
+    top: 9px;
+    bottom: 9px;
+    left: -14px;
+    width: 4px;
+    border-radius: 0 4px 4px 0;
+    background: var(--onm-teal);
+    content: '';
+}
+
+#onmProjectNav .onm-nav-button.active i {
+    color: #ffffff !important;
+    background: var(--onm-teal);
+}
+
+#onmProjectContent {
+    min-width: 0;
+    padding: 25px 32px 32px;
+    background: var(--onm-panel);
+}
+
+#onmProjectContent .onm-panel-header {
+    margin-bottom: 22px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--onm-line);
+}
+
+#onmProjectContent .onm-panel-header h2 {
+    color: var(--onm-navy) !important;
+    font-size: 20px;
+}
+
+#onmProjectContent .onm-panel-header p {
+    color: var(--onm-muted) !important;
+}
+
+#onmProjectContent .onm-form-group label {
+    color: var(--onm-text) !important;
+}
+
+#onmProjectContent .form-control {
+    min-height: 43px;
+    border: 1px solid #c8d5dd;
+    border-radius: 5px;
+    color: #243d50;
+    background-color: #ffffff;
+    box-shadow: none;
+}
+
+#onmProjectContent .form-control:focus {
+    border-color: var(--onm-teal);
+    box-shadow: 0 0 0 3px rgba(8, 127, 109, .12);
+}
+
+#onmProjectContent textarea.form-control {
+    min-height: 104px;
+}
+
+@media (max-width: 991.98px) {
+    #onmProjectWorkspace {
+        grid-template-columns: 225px minmax(0, 1fr);
+    }
+
+    #onmProjectContent {
+        padding-right: 22px;
+        padding-left: 22px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    #onmProjectPage {
+        padding: 12px 0 20px;
+    }
+
+    #onmProjectPage .onm-page-header {
+        align-items: flex-start;
+    }
+
+    #onmProjectPage .onm-page-header h1 {
+        font-size: 20px;
+    }
+
+    #onmProjectWorkspace {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        min-height: 0;
+    }
+
+    #onmProjectSidebar {
+        overflow-x: auto;
+        padding: 10px;
+        border-right: 0;
+        border-bottom: 1px solid var(--onm-line);
+    }
+
+    #onmProjectSidebar .onm-sidebar-title {
+        display: none !important;
+    }
+
+    #onmProjectNav {
+        display: flex;
+        width: max-content;
+        min-width: 100%;
+    }
+
+    #onmProjectNav .onm-nav-button {
+        width: auto;
+        min-height: 42px;
+        white-space: nowrap;
+    }
+
+    #onmProjectNav .onm-nav-button.active::before {
+        top: auto;
+        right: 10px;
+        bottom: -10px;
+        left: 10px;
+        width: auto;
+        height: 3px;
+        border-radius: 3px 3px 0 0;
+    }
+
+    #onmProjectContent {
+        padding: 21px 17px 28px;
+    }
+}
+
+@media (max-width: 479.98px) {
+    #onmProjectPage .onm-page-header p {
+        display: none;
+    }
+
+    #onmProjectPage .onm-page-header .btn {
+        width: 38px;
+        height: 38px;
+        overflow: hidden;
+        padding: 9px 11px;
+        white-space: nowrap;
+    }
+
+    #onmProjectPage .onm-page-header .btn i {
+        margin-right: 18px !important;
+    }
+}

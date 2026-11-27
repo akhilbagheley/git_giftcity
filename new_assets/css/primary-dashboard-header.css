@@ -1,0 +1,84 @@
+.page-header-view.primary-dashboard-page-header {
+    min-height: 44px;
+    margin-bottom: 10px;
+    padding: 5px 0;
+}
+
+.primary-dashboard-page-header .primary-dashboard-titlebar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.primary-dashboard-titlebar h2 {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: #153d69;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.primary-dashboard-titlebar .primary-dashboard-title-icon {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #2879d0, #087f8c);
+    color: #fff;
+    font-size: 13px;
+}
+
+.primary-dashboard-page-header .primary-dashboard-login {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    gap: 7px;
+    padding: 4px 8px;
+    border: 1px solid #d5e5f3;
+    border-radius: 8px;
+    background: linear-gradient(110deg, #edf4ff, #eef9f5);
+}
+
+.primary-dashboard-login > i {
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    flex: 0 0 22px;
+    border-radius: 6px;
+    background: #dcecfb;
+    color: #2464ad;
+    font-size: 12px;
+}
+
+.primary-dashboard-login > div {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 2px 6px;
+    min-width: 0;
+}
+
+.primary-dashboard-login span {
+    display: block;
+    color: #49627c;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.primary-dashboard-login strong {
+    display: block;
+    color: #153d69;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}

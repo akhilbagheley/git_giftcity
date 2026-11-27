@@ -1,0 +1,237 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter24pt-SemiBold.eot');
+    src: url('../fonts/inter/Inter24pt-SemiBold.eot?#iefix') format('embedded-opentype'), url('../fonts/inter/Inter24pt-SemiBold.woff2') format('woff2'), url('../fonts/inter/Inter24pt-SemiBold.woff') format('woff'), url('../fonts/inter/Inter24pt-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter24pt-Regular.eot');
+    src: url('../fonts/inter/Inter24pt-Regular.eot?#iefix') format('embedded-opentype'), url('../fonts/inter/Inter24pt-Regular.woff2') format('woff2'), url('../fonts/inter/Inter24pt-Regular.woff') format('woff'), url('../fonts/inter/Inter24pt-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter24pt-Medium.eot');
+    src: url('../fonts/inter/Inter24pt-Medium.eot?#iefix') format('embedded-opentype'), url('../fonts/inter/Inter24pt-Medium.woff2') format('woff2'), url('../fonts/inter/Inter24pt-Medium.woff') format('woff'), url('../fonts/inter/Inter24pt-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter28pt-Bold.eot');
+    src: url('../fonts/inter/Inter28pt-Bold.eot?#iefix') format('embedded-opentype'), url('../fonts/inter/Inter28pt-Bold.woff2') format('woff2'), url('../fonts/inter/Inter28pt-Bold.woff') format('woff'), url('../fonts/inter/Inter28pt-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+
+
+.mp-gov-logo .sidebar-brand {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 11;
+    text-decoration: none;
+}
+
+.mp-gov-logo .logo-brand {
+    max-width: 65px;
+    margin-right: 10px;
+}
+
+.mp-gov-logo .dept-title {
+    font-size: 16px;
+    color: #fff;
+    margin-bottom: 0;
+    font-weight: 600;
+    max-width: 140px;
+    line-height: 1.4;
+}
+
+.bg-dark-primary {
+    background-color: #003766 !important;
+}
+
+.top-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-left: 10px;
+}
+
+.simhasth-title {
+    color: #fff;
+    font-weight: bold;
+    font-size: 22px;
+    letter-spacing: .06em;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.project-title {
+    display: block;
+    font-weight: 500;
+    letter-spacing: initial;
+    font-size: 18px;
+    margin-top: 5px;
+
+}
+
+.pm-cm>img {
+    max-width: 100%;
+}
+
+.pm-cm {
+    max-width: 250px;
+    overflow: hidden;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 0px;
+}
+
+.main-header .profile-sec {
+    flex-direction: row;
+}
+
+.main-header .profile-sec .nav-item .nav-link {
+    color: #d1d3e2;
+}
+
+.main-header .profile-sec .nav-item .nav-link {
+    height: 4.375rem;
+    display: flex;
+    align-items: center;
+    padding: 0 .75rem;
+    position: relative;
+}
+
+.main-header .profile-sec .dropdown-toggle::after {
+    display: none;
+}
+
+.main-header .profile-sec .nav-item .nav-link .badge-counter {
+    position: absolute;
+    transform: scale(.7);
+    transform-origin: top right;
+    right: .25rem;
+    margin-top: -.25rem;
+}
+
+.main-header .profile-sec .topbar-divider {
+    width: 0;
+    border-right: 1px solid #e3e6f0;
+    height: calc(4.375rem - 2rem);
+    margin: auto 1rem;
+}
+
+.main-header .profile-sec .nav-item .nav-link .img-profile {
+    height: 2rem;
+    width: 2rem;
+}
+
+.main-header .profile-sec .dropdown-item {
+    display: block ;
+    width: 100%;
+    padding: .25rem 1.5rem;
+    clear: both;
+    font-weight: 400;
+    color: #3a3b45;
+    text-align: inherit;
+    white-space: nowrap;
+    background-color: transparent;
+    border: 0;
+}
+
+.text-gray-400 {
+    color: #d1d3e2 !important;
+}
+
+.main-header {
+    box-shadow: 0 .15rem 1.75rem 0 rgba(58, 59, 69, .15) !important;
+    background-color: #fff;
+}
+
+.main-header .profile-sec .dropdown-list .dropdown-header {
+    background-color: #4e73df;
+    border: 1px solid #4e73df;
+    padding-top: .75rem;
+    padding-bottom: .75rem;
+    color: #fff;
+    font-weight: 800;
+    font-size: .65rem;
+    text-transform: uppercase !important;
+}
+
+.main-header .profile-sec .dropdown-list {
+    padding: 0;
+    border: none;
+    overflow: hidden;
+}
+
+.main-header .profile-sec .dropdown-menu {
+    font-size: .85rem;
+}
+
+.main-header .profile-sec .dropdown-list .dropdown-item {
+    white-space: normal;
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+    border-left: 1px solid #e3e6f0;
+    border-right: 1px solid #e3e6f0;
+    border-bottom: 1px solid #e3e6f0;
+    line-height: 1.3rem;
+}
+
+.main-header .profile-sec .icon-circle {
+    height: 2.5rem;
+    width: 2.5rem;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-header .profile-sec .dropdown-menu{ 
+ transform: none !important;
+ position: absolute !important;
+ top: auto !important;
+}
+.animated--grow-in {
+    -webkit-animation-name: growIn;
+    animation-name: growIn;
+    -webkit-animation-duration: .2s;
+    animation-duration: .2s;
+    -webkit-animation-timing-function: transform cubic-bezier(.18,1.25,.4,1),opacity cubic-bezier(0,1,.4,1);
+    animation-timing-function: transform cubic-bezier(.18,1.25,.4,1),opacity cubic-bezier(0,1,.4,1);
+}
+ 
+@keyframes growIn {
+    0% {
+        transform: scale(.9);
+        opacity: 0
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1
+    }
+}
+
+@media (min-width: 576px) {
+    .main-header .profile-sec .dropdown-list {
+        width: 20rem !important;
+    }
+}

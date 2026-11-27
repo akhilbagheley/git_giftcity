@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Gujarat International Finance Tec-City | Login Page</title>
+    <!-- <//?php $this->load->view('common/head'); ?>  -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="<?= base_url('assets/images/favicon.png') ?>" type="image/x-icon" />
+    <link rel="stylesheet" href="<?= base_url('assets/public/css/bootstrap.min.css'); ?>" />
+    <link rel="stylesheet" type="text/css" href="<?= base_url('assets/public/css/login-new.css'); ?>">
+    <link rel="stylesheet" type="text/css" href="<?= base_url('new_assets/css/all.min.css'); ?>" />
+    <link rel="stylesheet" type="text/css" href="<?= base_url('new_assets/css/new_dashboard_style.css'); ?>" />
+    <link rel="stylesheet" type="text/css" href="<?= base_url('new_assets/css/vegas.min.css'); ?>" />
+
+    <style>
+        body {
+            padding: 0 !important;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="page-loader" style="display:none;">
+        <div class="loading">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        <span class="loading-text typing-text">Loading... Please Wait</span>
+    </div>
+
+    <!-- Login Sections Start Here -->
+    <div class="login-new-sec main-wrapper gift-city-login-wrapper">
+        <div class="container-fluid">
+            <div class="w-100 overflow-hidden position-relative flex-wrap d-block vh-100">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="d-lg-flex align-items-center justify-content-center d-none flex-wrap vh-100 bg-primary-transparent">
+                            <!-- Background Video -->
+                            <video class="bg-video pmis-login-video" autoplay muted loop playsinline>
+                                <source src="<?= base_url('new_assets/videos/gift-city-video.mp4'); ?>" type="video/mp4">
+                            </video>
+                            <div class="logo-desc-view logo-banner">
+                                <div class="logo-v text-center">
+                                    <img src="<?= base_url('assets/public/images/GIFT-CITY-LOGO.webp'); ?>" class="img-fluid" alt="Logo">
+                                </div>
+                                <h2 class="project-title text-white">Gujarat International Finance Tec-City</h2>
+                                <!-- <h2 class="project-title text-white"><span class="sub-tag-h">Government of </span> Gujarat</h2> -->
+                            </div>
+                            <!-- <div id="imgagefaddingsddsd">
+                                
+                            </div> -->
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-12 col-sm-12">
+                        <div class="row justify-content-center align-items-center vh-100 overflow-auto flex-wrap ">
+                            <div class="col-md-12 mx-auto vh-100">
+                                <form class="vh-100">
+                                    <div class="d-flex flex-column justify-content-between p-4 pb-0">
+                                        <div class="login-body">
+                                            <div class="logo-desc-view">
+                                                <div class="logo-v">
+                                                    <img src="<?= base_url('assets/public/images/GIFT-CITY-LOGO.webp'); ?>"
+                                                        class="img-fluid" alt="Logo">
+                                                </div>
+                                                <h2 class="project-title">Gujarat International Finance Tec-City <span class="sub-tag-h">Integrated Infrastructure Project Management System (IIPMS)</span></h2>
+                                            </div>
+                                            <div class="alert alert-warning alert-dismissible fade hide" id="error_msg" role="alert"></div>
+                                            <div class="mb-2">
+                                                <label class="form-label" for="username">Username</label>
+                                                <div class=" input-field-icon">
+                                                    <input type="text" id="username" placeholder="Enter Username" name="username" class="form-control border-end-0">
+                                                    <span class="input-icon">
+                                                        <i class="fas fa-envelope"></i>
+                                                    </span>
+                                                </div>
+                                                <span class="error" id="ErrUsername"></span>
+                                            </div>
+                                            <div class="mb-2">
+                                                <label class="form-label">Password</label>
+                                                <div class="pass-group input-field-icon">
+                                                    <input type="password" id="password" placeholder="Enter Password" name="password" class="pass-input form-control">
+                                                    <span class="input-icon fas toggle-password fa-eye-slash show_password" id="confirmPasswordEye"></span>
+                                                    <!-- <a href="javascript:void(0)" class="show_password" ><i class="fa fa-eye prefix"></i></a> -->
+                                                </div>
+                                                <span class="error" id="ErrPassword"></span>
+                                            </div>
+                                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                                <div class="d-flex align-items-center">
+                                                    <div class="form-check form-check-md mb-0">
+                                                        <input class="form-check-input" name="remember_me" id="checkbox1" type="checkbox">
+                                                        <label for="remember_me" class="form-check-label mt-0">Remember Me</label>
+                                                    </div>
+                                                </div>
+                                                <!-- <div class="text-end">
+                                                    <a href="javascript:void(0);" class="link-danger">Forgot Password?</a>
+                                                </div> -->
+                                            </div>
+                                            <div class="mb-3">
+                                                <input type="submit" name="submit" id="user_login_btn" class="btn btn-primary w-100" value="Sign In">
+                                            </div>
+                                           
+                                        </div>
+
+
+                                    </div>
+                                    <div class="mt-5 pb-4 text-center footer-login">
+                                        <p class="mb-0 text-gray-9">Copyright &copy; 2026 - GIFT City, Government of Gujarat.</p>
+                                    </div>
+                            </div>
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+
+
+
+   
+ 
+    <?php $this->load->view('common/foot'); ?>
+    <?php if (isset($_COOKIE['username']) and isset($_COOKIE['password'])) {
+        $username = $_COOKIE['username'];
+        $password = $_COOKIE['password'];
+        echo '<script>
+        document.getElementById("username").value="' . $username . '";
+        document.getElementById("password").value="' . $password . '";
+        
+        </script>';
+    } ?>
+    <script type="text/javascript">
+        $(document).on('click', '.toggle-password', function() {
+            // Toggle icon
+            $(this).toggleClass("fa-eye fa-eye-slash");
+
+            // Toggle input type
+            var input = $('#password');
+            if (input.attr("type") === "password") {
+                input.attr("type", "text");
+            } else {
+                input.attr("type", "password");
+            }
+        });
+    </script>
+    <script type="text/javascript">
+        //User login Script
+
+        $('#user_login_btn').click(function(e) {
+            e.preventDefault();
+            var username = $('#username').val();
+            var password = $('#password').val();
+            var secretKey = 'SIMHASTH@2025';
+
+            var csrfName = $('input[type="hidden"]').attr('name');
+            var csrfHash = $('input[type="hidden"]').val();
+
+            // 🔐 AES Encrypt
+            var encryptedPassword = CryptoJS.AES.encrypt(password, secretKey).toString();
+
+            $('#password').val(encryptedPassword);
+
+
+            // var rem = [];
+            // $(".remember:checked").each(function() {
+            //     rem.push($(this).val());
+            // });
+
+            var rem = [];
+            $(".remember:checked").each(function() {
+                rem.push($(this).val());
+            });
+            // var rem = chkArray.join(',') ;
+            //alert(rem);
+            if (username == '') {
+                $('#username').show();
+                $('#ErrUsername').html('Please enter username');
+                return false;
+            } else {
+                $('#ErrUsername').html('');
+            }
+            if (password == '') {
+                $('#password').show();
+                $('#ErrPassword').html('Please enter password');
+                return false;
+            } else {
+                $('#ErrPassword').html('');
+            }
+            $('#page-loader').fadeIn('slow');
+
+            $.ajax({
+                type: "POST",
+                //async: true,
+                url: '<?= base_url('Login/user_login'); ?>',
+                data: {
+                    username: username,
+                    password: encryptedPassword,
+                    remember: rem
+                },
+                success: function(response) {
+                    var res = JSON.parse(response);
+
+                    if (res.status == 1) {
+                        var rediredtUrl = '<?= base_url() ?>' + res.landingPage;
+                        window.location.href = rediredtUrl;
+                    } else if (res.status == 2) {
+                        $('.alert-warning').removeClass('hide');
+                        $('.alert-warning').addClass('show');
+                        $('#error_msg').show();
+                        $('#error_msg').html('You are account has been suspended. Please contact to admin');
+                        $('#page-loader').fadeOut('slow');
+                    } else if (res.status == 0) {
+                        $('.alert-warning').removeClass('hide');
+                        $('.alert-warning').addClass('show');
+                        $('#error_msg').show();
+                        $('#error_msg').text("You are entering Wrong Username or Password");
+                        $('#page-loader').fadeOut('slow');
+                    } else if (res.success == false) {
+                        $('#ErrUsername').text(res.message.username);
+                        $('#ErrPassword').text(res.message.password);
+                        $('#page-loader').fadeOut('slow');
+                        //console.log(res.message);
+                    }
+                }
+            });
+
+        });
+
+
+        $('#imgagefadding').vegas({
+            overlay: false,
+            transition: 'blur',
+            transitionDuration: 2000,
+            delay: 5000,
+            color: 'black',
+            animation: 'random',
+            animationDuration: 10000,
+            slides: [{
+                    src: '<?= base_url('assets/public/images/kumbh-banner-1.jpg'); ?>'
+                },
+                {
+                    src: '<?= base_url('assets/public/images/kumbh-banner-2.jpg'); ?>'
+                },
+                {
+                    src: '<?= base_url('assets/public/images/kumbh-banner-1.jpg'); ?>'
+                }
+
+            ]
+        });
+    </script>
+
+    <script>
+        $(document).on('click', '#confirmPasswordEye', function(event) {
+            $(this).find('i').toggleClass('fa-eye fa-eye-slash');
+            var password = $('#password');
+            var passwordAttr = password.attr('type');
+
+            if (passwordAttr == 'password') {
+                $('#' + inputID).attr('type', 'text');
+
+            } else {
+                $('#' + inputID).attr('type', 'password');
+
+            }
+        });
+    </script>
+    <script>
+        $(function() {
+            const targetDate = new Date(Date.UTC(2028, 3, 9));
+            const now = new Date();
+            const todayUTC = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+            let remaining = Math.ceil((targetDate - todayUTC) / (1000 * 60 * 60 * 24));
+            if (remaining < 0) remaining = 0;
+            const startCount = remaining + 3;
+
+            function animateCounter($element, from, to, duration) {
+                const range = from - to;
+                const startTime = performance.now();
+                const stepSize = Math.max(Math.floor(range / 50), 1);
+
+                function update(currentTime) {
+                    const elapsed = currentTime - startTime;
+                    const progress = Math.min(elapsed / duration, 1);
+                    const currentValue = Math.floor(from - progress * range);
+                    const steppedValue = Math.ceil(currentValue / stepSize) * stepSize;
+                    $element.text(Math.max(steppedValue, to));
+
+                    if (progress < 1) {
+                        requestAnimationFrame(update);
+                    } else {
+                        $element.text(to);
+                    }
+                }
+                requestAnimationFrame(update);
+            }
+
+            // $('#daysRemaining ').text(startCount); 
+            // setTimeout(() => {
+            //     animateCounter($('#daysRemaining '), startCount, remaining, 2000);
+            // }, 500); 
+            // $('#dayModal').fadeIn(500);
+
+            $('#closeModal').on('click', function() {
+                $('#dayModal').fadeOut(400);
+            });
+
+            $('#closeModal1').on('click', function() {
+                $('#dayModal').fadeOut(400);
+            });
+
+            $('#dayModal').on('click', function(e) {
+                if ($(e.target).is('#dayModal')) {
+                    $(this).fadeOut(400);
+                }
+            });
+        });
+
+        function redirectToLive() {
+            var url = 'https://www.simhasthpmis.mp.gov.in';
+            window.location = url;
+        }
+    </script>
+</body>
+
+</html>

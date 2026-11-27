@@ -1,0 +1,124 @@
+.card-box-filter {
+  background: #002160;;
+  border-radius: 7px;
+}
+.card-box-filter .fa {
+  position: absolute;
+  top: 11px;
+  right: 11px;
+  color: #999;
+  z-index: 10;
+}
+
+.btn-custom {
+  background: #ff9f00 !important;
+}
+.btn-custom:hover {
+  background: #d68502 !important;
+}
+
+.overflow-x-scroll {
+  overflow-x: scroll;
+  max-width: 700px !important;
+}
+.overflow-x-scroll::-webkit-scrollbar {
+  width: 6px; /* vertical scrollbar */
+  height: 6px; /* horizontal scrollbar */
+}
+
+.dash-tabs {
+  border-bottom: 0px !important;
+}
+.dash-tabs .nav-link {
+  background: #f2f2f2 !important;
+  margin-right: 8px;
+}
+.dash-tabs .nav-link.active {
+  background: #6a0d0c !important;
+  color: #fff !important;
+  border-color: #6a0d0c !important;
+}
+
+#project_dashboard_length {
+  display: none;
+}
+
+.hover-listing .listing:hover {
+  background: #f2f2f2 !important;
+  transition: background 0.3s ease;
+}
+
+.listing {
+  cursor: pointer;
+}
+
+.card-box {
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.card-box .card-box-header {
+  background: #002160;;
+  padding: 10px;
+  text-align: left !important;
+}
+.card-box .card-box-header h4 {
+  font-size: 16px;
+  color: #fff;
+  font-weight: 500;
+  margin-bottom: 0px;
+}
+.card-box .card-box-content {
+  padding: 15px;
+  background: #D2DFFF;
+}
+.card-box .card-box-content .card-box-title {
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.card-box .card-box-content .card {
+  text-align: center;
+}
+.card-box .card-box-content .card span {
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 10px;
+}
+.card-box .card-box-content .card h6 {
+  font-size: 24px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 0px;
+}
+.card-box .card-box-content .card h5 {
+  font-size: 20px;
+  color: #6a0d0c;
+  font-weight: 600;
+  margin-bottom: 0px;
+}
+
+.PopupTable thead th:first-child {
+  width: 6% !important;
+  text-align: center;
+}
+.PopupTable tbody td:first-child {
+  text-align: center;
+}
+
+.cursor {
+  cursor: pointer;
+}
+
+.scroll-width {
+  overflow-x: scroll;
+}
+.scroll-width::-webkit-scrollbar {
+  width: 6px; /* vertical scrollbar */
+  height: 6px; /* horizontal scrollbar */
+}/*# sourceMappingURL=dashboard-new.css.map */

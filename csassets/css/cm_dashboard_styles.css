@@ -1,0 +1,663 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    overflow-x: hidden;
+}
+
+
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+}
+
+.title h3 {
+    font-size: 14px;
+    color: #444;
+    font-weight: normal;
+}
+
+.title h2 {
+    font-size: 18px;
+    color: #000;
+    font-weight: bold;
+}
+
+.header-center {
+    text-align: center;
+}
+
+.header-center h1 {
+    font-size: 24px;
+    color: #000;
+}
+
+.header-center p {
+    font-size: 14px;
+    color: #666;
+}
+
+.header-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.top-links {
+    margin-bottom: 5px;
+}
+
+.font-size-btn, .theme-btn, .language-select {
+    margin-left: 10px;
+    font-size: 12px;
+    text-decoration: none;
+    color: #333;
+}
+
+.profile-images {
+    display: flex;
+}
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+
+/* Navigation Menu */
+.main-menu {
+    display: flex;
+    justify-content: space-between;
+    background-color: #007bff;
+    padding: 10px 20px;
+    color: white;
+}
+
+.main-menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.main-menu ul li {
+    margin-right: 5px;
+}
+
+.main-menu ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.main-menu ul li a i {
+    margin-right: 5px;
+}
+
+.nav-right {
+    display: flex;
+}
+
+.nav-right a {
+    color: white;
+    margin-left: 15px;
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Dashboard Title */
+.dashboard-title {
+    background-color: #c9f5f1;
+    padding: 10px 20px;
+    border-bottom: 1px solid #a8e8e1;
+}
+
+.dashboard-title h2 {
+    color: #006;
+    font-size: 18px;
+}
+
+/* Filters - Updated as per image */
+.filters {
+    display: flex;
+    padding: 10px 20px;
+    background-color: #e0e0e0;
+    align-items: center;
+}
+
+/* New filter toggle style with labels on both sides */
+.filter-toggle {
+    display: flex;
+    align-items: center;
+    padding: 5px 15px;
+    background-color: #ccc;
+    border-radius: 25px;
+    margin-right: 15px;
+    height: 34px;
+}
+
+.filter-toggle .left-label,
+.filter-toggle .right-label {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.filter-toggle .left-label {
+    margin-right: 10px;
+}
+
+.filter-toggle .right-label {
+    margin-left: 10px;
+}
+
+/* Custom dropdown style */
+.custom-select {
+    position: relative;
+    margin-right: 15px;
+    min-width: 200px;
+    
+}
+
+.select-selected {
+    background-color: white;
+    padding: 3px 12px;
+    border-radius: 25px;
+    border: 4px solid #a9a8a8;
+    cursor: pointer;
+    user-select: none;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Hide the original select element */
+.select-hide {
+    display: none;
+}
+
+.select-items {
+    position: absolute;
+    background-color: white;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 5px;
+}
+
+.select-items div {
+    color: black;
+    padding: 8px 16px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.select-items div:hover, .same-as-selected {
+    background-color: #afaeae;
+}
+
+/* Switch toggle */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 20px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 2px;
+    bottom: 2px;
+    background-color: white;
+    transition: .4s;
+}
+
+input:checked + .slider {
+    background-color: #f8d52c;
+}
+
+input:checked + .slider:before {
+    transform: translateX(20px);
+}
+
+.slider.round {
+    border-radius: 20px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+.dropdown-arrow {
+    margin-left: auto;
+    cursor: pointer;
+    color: rgb(4, 25, 74);
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ 
+
+/* Additional filters section */
+.additional-filters {
+    background-color: #e0e0e0;
+    padding: 10px 20px;
+    border-top: 1px solid #ccc;
+}
+
+.filter-row {
+    display: flex;
+    align-items: center;
+}
+
+/* Hide native dropdown arrow */
+.language-select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-position: right center;
+    background-repeat: no-repeat;
+    padding-right: 15px;
+}
+
+/* Metrics Row */
+.metrics-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    margin-top: 10px;
+    margin-bottom: -15px;
+}
+
+.metric-box {
+    flex: 1;
+    margin: 0 8px;
+    padding: 20px;
+    border-radius: 2px;
+    text-align: center;
+    color: white;
+    box-shadow: 5px 7px 4px rgba(0, 0, 0, 0.2),
+                -5px 7px 4px rgba(0, 0, 0, 0.2);
+}
+
+.dark-blue {
+    background-color: #00205b;
+}
+
+.dual-metric {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-metric, .right-metric {
+    width: 50%;
+}
+
+.metric-box h2 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.metric-box p {
+    font-size: 14px;
+}
+
+/* Blue Table */
+.blue-table {
+    margin: 25px;
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: #0077be;
+    color: white;
+    box-shadow: 5px 7px 4px rgba(0, 0, 0, 0.2),
+                -5px 7px 4px rgba(0, 0, 0, 0.2);
+}
+
+.table-header {
+    display: flex;
+    
+}
+
+.header-cell {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    background-color: #0077be;
+}
+
+.header-cell:first-child {
+    flex: 0.7;
+    text-align: left;
+}
+
+.table-row {
+    display: flex;
+    /* border-top: 1px solid rgba(255, 255, 255, 0.2); */
+}
+
+.row-label {
+    flex: 0.7;
+    padding: 10px;
+    text-align: left;
+}
+
+.row-value {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.row-value span {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+/* Approval Table */
+.approval-table {
+    margin: 20px;
+    border-radius: 2px;
+    overflow: hidden;
+    background-color: #f5f5f5;
+    border: 1px solid #ccc;
+    box-shadow: 5px 7px 4px rgba(0, 0, 0, 0.2),
+                -5px 7px 4px rgba(0, 0, 0, 0.2);
+}
+
+.approval-table .header-cell {
+    background-color: #ffffff;
+    color: #333;
+    border-right: 2px solid #0b62c0;
+    
+}
+
+.approval-table .table-row {
+    background-color: #ffffff;
+}
+
+.approval-table .row-label,
+.approval-table .row-value {
+    color: #333;
+    border-right: 2px solid #0b62c0;
+}
+
+/* Status Boxes */
+.status-boxes {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.status-section {
+    width: 32%;
+    background-color: #f5f5f5;
+    border-radius: 2px;
+    overflow: hidden;
+    border: 1px solid #ccc;
+    box-shadow: 5px 7px 4px rgba(0, 0, 0, 0.2),
+                -5px 7px 4px rgba(0, 0, 0, 0.2);
+}
+
+.status-section h3 {
+    padding: 10px;
+    font-size: 16px;
+    text-align: center;
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #ccc;
+}
+
+.status-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.status-box {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+}
+
+.green-bg {
+    background-color: #e3f1e3;
+    color: #333;
+}
+
+.status-box h3 {
+    font-size: 24px;
+    background: none;
+    border: none;
+    padding: 0;
+    margin-bottom: 5px;
+}
+
+.status-box p {
+    font-size: 14px;
+}
+
+/* Tender Status */
+.tender-status {
+    margin: 20px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    /* border: 1px solid #ccc; */
+}
+
+.tender-status h3 {
+    padding: 10px;
+    text-align: center;
+    /* border-bottom: 1px solid #ccc; */
+}
+
+.tender-flow {
+    display: flex;
+    padding: 10px;
+    position: relative;
+}
+
+.tender-flow-01{
+    display: flex;
+    flex: 2;
+    position: relative;
+    box-shadow: 5px 7px 4px rgba(0, 0, 0, 0.2),
+                -5px 7px 4px rgba(0, 0, 0, 0.2);
+
+}
+
+.tender-flow-02 {
+    display: flex;
+    flex: 1;
+    position: relative;
+    box-shadow: 5px 7px 4px rgba(0, 0, 0, 0.2),
+                -5px 7px 4px rgba(0, 0, 0, 0.2);
+}
+
+.tender-step {
+    padding: 20px;
+    text-align: center;
+    /* margin-right: 10px; */
+    flex: 1;
+    color: rgb(0, 0, 0);
+    position: relative;
+}
+
+.blue-light {
+    background-color: #87ceeb;
+}
+
+.blue {
+    background-color: #0077be;
+    color: white;
+}
+
+.navy {
+    background-color: #00205b;
+    color: yellowgreen;
+}
+
+.yellow {
+    background-color: #ffcc00;
+    color: #333;
+}
+
+.tender-step h3 {
+    border: none;
+    background: none;
+    font-size: 22px;
+    padding: 0;
+}
+
+.tender-step p {
+    font-size: 15px;
+}
+
+.arrow-right {
+    width: 0;
+    height: 0;
+    border-top: 20px solid transparent;
+    border-bottom: 20px solid transparent;
+    border-left: 20px solid #87ceeb;
+    margin: auto 0;
+    /* z-index: 10;   */
+}
+
+/* Progress Section */
+.progress-section {
+    margin: 20px;
+    text-align: center;
+}
+
+.progress-section h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.progress-section span {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.progress-boxes {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.progress-box {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    margin-right: 20px;
+    color: #030303;
+    box-shadow: 5px 7px 4px rgba(0, 0, 0, 0.2),
+                -5px 7px 4px rgba(0, 0, 0, 0.2);
+}
+
+.progress-box:last-child {
+    margin-right: 0;
+}
+
+.red {
+    background-color: #ff3333;
+}
+
+.pink {
+    background-color: #ff9999;
+}
+
+.beige {
+    background-color: #f5deb3;
+    color: #333;
+}
+
+.sand {
+    background-color: #f4a460;
+}
+
+.gold {
+    background-color: #ffd700;
+    color: #333;
+}
+
+.yellow {
+    background-color: #ffff00;
+    color: #333;
+}
+
+.green {
+    background-color: #66cc66;
+}
+
+.progress-box h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.progress-box p {
+    font-size: 12px;
+}

@@ -1,0 +1,110 @@
+.top_btns_action li .btn {
+    margin-bottom: 0;
+    font-size: 11px;
+    margin: 0 2px;
+    text-transform: capitalize;
+    font-weight: 300;
+    border-radius: 2px;
+}
+.top_btns_action li .btn.filter_btn {
+    background-color: #0084bf;
+    color: #ffffff;
+}
+.filter_prodcuts {
+    margin: 0rem auto;
+    margin-bottom: 15px;
+}
+.filter_prodcuts .filter_products_list {
+    margin-bottom: 0;
+}
+.filter_prodcuts .filter_products_list li .title {
+    font-size: 13px;
+}
+.width-20 {
+    width: 20%;
+}
+.bmd-form-group.form-group {
+    /* margin-bottom: 0; */
+    position: relative;
+}
+.bmd-form-group .form-control {
+    margin-left: 1.5rem;
+    width: 92%;
+    width: calc(100% - 1.5rem);
+    border: none;
+    /* border-bottom: 1px solid #ccc; */
+    border-radius: 0;
+    padding: 7px 0;
+}
+.prefix {
+    position: absolute;
+    top: 35px;
+    color: #aba9a9;
+}
+.bmd-form-group .bmd-label-floating{
+	margin-bottom: 0;
+}
+.filter_prodcuts .filter_products_list li .btn-container .search_btn {
+    font-size: 11px;
+    border-radius: 2px;
+    color: #fff;
+}
+.width-100{
+	width: 100%;
+}
+.filter_search_button{
+	text-align: center;
+}
+.task_table_list thead tr th:nth-child(1){
+	width: 8%;
+}
+.task_table_list thead tr th:nth-child(2){
+	width: 35%;
+}
+.swal2-container .swal2-popup {
+    width: 25em;
+}
+.swal2-container .swal2-popup .swal2-header .swal2-title {
+    font-size: 17px;
+}
+.swal2-container .swal2-popup .swal2-actions .swal2-confirm {
+    margin-bottom: 0;
+    font-size: 11px !important;
+    margin: 0 2px;
+    text-transform: capitalize;
+    font-weight: 300;
+    border-radius: 2px !important;
+    background-color: #0084bf;
+    color: #ffffff;
+}
+.swal2-container .swal2-popup .swal2-actions .swal2-cancel {
+    margin-bottom: 0;
+    font-size: 11px !important;
+    margin: 0 2px;
+    text-transform: capitalize;
+    font-weight: 300;
+    border-radius: 2px !important;
+}
+.project_name_drop{
+	margin-bottom: 0;
+}
+.form-control{
+border-bottom: 0;
+}
+
+.addTask_project_drop{
+        border-bottom: 1px dashed #e9e9e9;
+    margin-bottom: 12px;
+}
+.addTask_project_drop .bmd-form-group.form-group{
+    margin-bottom: 10px;
+}
+.addTask_project_drop .bmd-form-group.form-group select{
+        border: 1px solid #e7e7e7;
+        background: none;
+    border-radius: 6px;
+    }
+    .task_preview_table_list{
+        max-height: 415px;
+    overflow: auto;
+    }

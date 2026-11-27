@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Switch to Prod</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <!-- Material Web (Material 3) -->
+  <script type="module" src="https://esm.run/@material/web/all.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f5f5f5; 
+      font-family: "Rubik", serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 30px;
+      border-radius: 20px;
+      background: white;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    md-outlined-text-field {
+      width: 350px;
+    }
+    md-outlined-field{
+     font-family: "Rubik", serif;
+    }
+    *{
+       font-family: "Rubik", serif;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+  <!-- Text Field -->
+  <md-outlined-text-field
+    id="envField"
+    label="Environment"
+    value="Development">
+  </md-outlined-text-field>
+
+  <!-- Toggle Switch -->
+  <md-switch id="prodSwitch"></md-switch>
+
+  <!-- Status Text -->
+  <p id="envStatus">Current: Dev</p>
+
+</div>
+  <script>
+  const switchEl = document.getElementById('prodSwitch');
+  const envField = document.getElementById('envField');
+  const envStatus = document.getElementById('envStatus');
+
+  switchEl.addEventListener('input', () => {
+    const isProd = switchEl.selected;
+
+    // Update text field
+    envField.value = isProd ? "Production" : "Development";
+
+    // Update below text
+    envStatus.textContent = isProd 
+      ? "Current: Prod" 
+      : "Current: Dev";
+
+    console.log("Switch is:", isProd ? "ON (Prod)" : "OFF (Dev)");
+  });
+</script>
+
+</body>
+</html>

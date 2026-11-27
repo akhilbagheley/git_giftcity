@@ -1,0 +1,37 @@
+# Block composer files
+<FilesMatch "(composer\.json|composer\.lock|package\.json|package-lock\.json|yarn\.lock)">
+    Require all denied
+</FilesMatch>
+
+# Block environment files
+<FilesMatch "^(\.env|\.git|\.gitignore|\.htaccess|README|LICENSE)">
+    Require all denied
+</FilesMatch>
+
+# Clickjacking protection
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Content-Security-Policy "frame-ancestors 'self';"
+
+RewriteEngine On
+#RewriteBase /demo/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?/$1 [L]
+
+<FilesMatch "\.(kml|kmz)$">
+  Header set Access-Control-Allow-Origin "*"
+  Header set Content-Type "application/vnd.google-earth.kml+xml"
+</FilesMatch>
+
+
+<IfModule mod_headers.c>
+    # Content Security Policy
+
+Header set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.google.com https://fonts.googleapis.com 'unsafe-inline' ; font-src 'self' data:; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; img-src 'self' data: https://api.maptiler.com https://*.tile.openstreetmap.org; connect-src 'self' http: https: wss:; frame-ancestors 'self';"
+
+
+</IfModule>

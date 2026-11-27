@@ -1,0 +1,902 @@
+
+
+.header-bg{
+    background: url(../images/grenadaimg/img3.png) no-repeat;
+    background-position: right;
+  
+  }
+  
+.dashviewcLS {
+    position: relative;
+}
+
+/*.requiredProg {position: absolute;top: 0px;left: 65%;width: 20%;}
+
+.actualProg {
+    position: absolute;
+    top: 0px;
+    left: 41%;
+    width: 20%;
+}
+*/
+
+.bmd-form-group.form-group {
+    width: 326px;
+    margin: 0 auto;
+    margin-bottom: 0px;
+}
+body .projectNameSelect {
+    height: 34px;
+    border: none !important;
+    background: var(--primary-color);
+    color: var(--primary-color);
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    text-align: left !important;
+    padding: 0px !important;
+}
+
+.selectTextone {
+    margin-bottom: 5px;
+    font-size: 11px;
+    font-weight: 400 !important;
+    color: black;
+}
+.actualNum {
+        margin-bottom: 0px;
+    
+    background: #b38ce3;
+    border: 0px;
+    height: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+
+    border-radius: 5px;
+}
+
+
+.requiredProg .actualNum {
+    background: #f7931e;
+}
+.allTaskCombine {
+    justify-content: center;
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.allTaskCombine .tasksA {
+    width: 100%;
+    margin: 0px;
+    width: 100%;
+    padding: 0px 4px;
+}
+
+
+.card-body.bodyClrCard {
+   
+    border: 1px solid #5dbcf2;
+    border-radius: 5px;
+    background: #f4f4f4;
+    padding: 6px 5px;
+}
+
+.bodyClrCard .row {
+    margin: 0px;
+    background: transparent;
+}
+
+.main-block div {
+    background: none;
+}
+.warpelement {
+    grid-template-columns: repeat(5, 1fr);
+    display: grid;
+}
+.warpelement .card {
+    padding: 6px;
+    margin: 0px 4px;
+    background: var(--primary-color);
+}
+
+.warpelement .main-block {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+/*.primageBorder {
+    margin-bottom: 0px;
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    position: relative;
+    background: white;
+    border: 1px solid red;
+    margin: 12px 7px;
+}*/
+
+/*.newBorderAdd {position: absolute;top: 50%;left: 50%;transform: translate(-50%, -50%);width: 100%;padding: 0px 21px !important;}*/
+.inncircle {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column-gap: 7px;
+    grid-row-gap: 7px;
+}
+.card.newBorderAdd {
+    background: transparent;
+    text-align: center;
+    box-shadow: none;
+}
+
+.primageBorder:nth-child(1),.primageBorder:nth-child(7), .primageBorder:nth-child(13) {
+    border: 2px solid #d9655f;
+}
+
+.primageBorder:nth-child(2), .primageBorder:nth-child(8), .primageBorder:nth-child(14) {
+    border: 2px solid #c6aae4;
+}
+.primageBorder:nth-child(3),  .primageBorder:nth-child(9), .primageBorder:nth-child(15){
+     border: 2px solid #b9dae9;
+}
+
+.primageBorder:nth-child(4),  .primageBorder:nth-child(10), .primageBorder:nth-child(16){
+     border: 2px solid #5db8ad;
+}
+.primageBorder:nth-child(5),  .primageBorder:nth-child(11), .primageBorder:nth-child(17){
+     border: 2px solid #eaa151;
+}
+.primageBorder:nth-child(6), .primageBorder:nth-child(12), .primageBorder:nth-child(18){
+     border: 2px solid #c3b39d;
+}
+
+.count-title {
+    font-size: 30px;
+    color: black;
+    font-weight: 500;
+}
+
+.card_header h4 {
+    background: none;
+    color: grey;
+    font-weight: 600;
+    font-size: 21px;
+    text-align: left;
+    padding: 0px;
+    position: relative;
+    width: 100%;
+    margin-bottom: 0px;
+}
+/*
+.card_header h4::after {
+    content: "";
+    background: #f7931e;
+    height: 1px;
+    width: 100%;
+    display: block;
+    position: absolute;
+    top: 13px;
+}
+*/
+.card_header {
+    position: relative;
+}
+
+
+.clickNumber p {
+    margin-bottom: 0px;
+    text-align: right;
+    font-size: 10px;
+}
+.card_header span {
+    padding-right: 11px;
+}
+
+
+.card.kpis .card-body {
+    padding-top: 0px;
+}
+.headingSub{
+    background: white; 
+    
+    z-index: 6;
+    position: relative;
+}
+.stageConstructProgress {
+    position: relative;
+}
+.stageNew {
+    position: relative;
+    top: -52px;
+    right: 0px;
+    padding: 0px !important;
+}
+.stageNew h5 {
+    text-align: right;
+}
+.card-header.stageNew.stage h5 a {
+    background: var(--primary-color);
+    padding: 8px 12px;
+    border-radius: 7px;
+}
+.physical_financial_switch {
+    left: 0px;
+}
+
+.physical_financial_switch .nav-pills .nav-link.active, .physical_financial_switch .nav-pills .show>.nav-link {
+    background: var(--primary-color);
+    color: white !important;
+}
+
+.physical_financial_switch .nav-pills>li>a, .physical_financial_switch .nav-tabs>li>a {
+    border-radius: 5px;
+    background: #e1e7ed;
+    border: none;
+}
+ .physical_financial_switch .nav-pills>li>a, .physical_financial_switch .nav-tabs>li>a{
+  
+      padding: 5px 22px;
+  }
+  
+  .physical_financial_switch .nav-pills .nav-link.active, .physical_financial_switch .nav-pills .show>.nav-link {
+    
+      position: relative;
+      z-index: 9;
+  }
+  .physical_financial .highcharts-title{display: none;}
+
+
+
+
+body .newDashclass1 .progress {
+  background: #e1d1f4;
+  justify-content: flex-start;
+    border-radius: 6px;
+/*  align-items: center;*/
+  position: relative;
+  padding: 0 0px;
+  display: flex;
+  height: 30px;
+  width: 100%;
+}
+
+body .newDashclass1 .progress-value {
+  animation: load 3s normal forwards;
+  box-shadow: 0 10px 40px -10px #fff;
+  border-radius: 6px;
+  background: #b38ce3;
+  height: 30px;
+  width: 0;
+}
+
+body .newDashclass1 .requiredProg .progress {
+   background: #ffca8d;
+}
+
+body .newDashclass1 .requiredProg .progress-value{
+     background: #f7931e;
+      animation: loadReq 3s normal forwards;
+ 
+}
+@keyframes load {
+  0% { width: 0; }
+  100% { width: 68%; }
+}
+
+@keyframes loadReq {
+  0% { width: 0; }
+  100% { width: 88%; }
+}
+
+body .newDashclass1 .progress-value p {
+    font-size: 13px;
+    position: absolute;
+    top: 14px;
+    left: 8px;
+    color: white;
+}
+
+/*.warpelement .card p {
+    font-size: 10px;
+}*/
+
+/*.warpelement .main-block span {
+    font-size: 12px;
+}
+*/
+.warpelement .card {
+    padding: 4px 0px;
+    margin: 0px 2px;
+}
+/*.warpelement .main-block span {
+    font-size: 10px;
+}*/
+
+
+div#timeline-0 {background: #ff000000 !important;}
+
+div#highcharts-bgpzo4f-219 {
+    background: #ff000000 !important;
+}
+
+svg.highcharts-root {
+    background: #ff000000 !important;
+}
+
+rect.highcharts-background {
+    fill: #ff000000 !important;
+}
+
+.stageConstructProgress .card {
+    background: none;
+}
+
+
+
+g.highcharts-no-tooltip.highcharts-button.highcharts-contextbutton.highcharts-button-normal {
+    display: none;
+}
+
+.stageConstructProgress .card-body {
+    padding: 0px;
+}
+
+.physical_financial_switch {
+    z-index: 9;
+}
+.visualBody .card-body {
+    padding: 0px 16px;
+}
+
+body{
+    background: white !important;
+}
+
+.activityImageSlideDash .card_header span {
+    position: absolute;
+    background: var(--primary-color);
+    color: white;
+    padding: 4px 20px;
+    font-size: 15px;
+    border-radius: 11px;
+    top: -14px;
+    left: 19px;
+    font-weight: 400;
+}
+
+.activityImageSlideDash {
+   /* border: 2px solid var(--primary-color)*/
+    position: relative;
+    margin-top: 13px;
+    /*background: #f3f3f3;
+*/}
+
+.activityImageSlideDash .card {
+    background: none;
+    border: none;
+    box-shadow: none;
+    margin-bottom: 0px;
+}
+
+.activityImageSlideDash .card_header h4::after {
+    content: none;
+}
+
+.activeImageSlide {
+    background: #f3f3f3;
+    border-radius: 6px;
+}
+
+
+.activityImageSlideDash .owl-dots {
+    display: none;
+}
+.activeImageSlide a.btn.btn-primary {
+   padding: 0px;
+    background: none !important;
+    color: var(--primary-color) !important;
+    z-index: 9;
+    position: relative;
+}
+
+.activeImageSlide .card-body {
+    padding-bottom: 9px;
+    height: 183px;
+}
+
+.activeImageSlide .owl-nav i {
+    background: var(--primary-color) !important;
+}
+
+.activeImageSlide button.owl-prev {
+    position: absolute;
+    top: 81px;
+
+}
+
+.activeImageSlide button.owl-next {
+    position: absolute;
+    left: 38px;
+    text-align: left;
+    top: 81px;
+}
+.selectTabon .bmd-form-group .form-control:focus {
+    background: var(--primary-color);
+    color: var(--primary-color);
+}
+.selectTabon .bmd-form-group .form-control option {
+    background: white;
+}
+
+
+.primageBorder  .card-body {padding-top: 0px !important;position: absolute;top: 50%;transform: translate(-50%, -50%);left: 50%;width: 100%;padding-bottom: 0px !important;}
+
+.card.newBorderAdd {
+    margin-bottom: 0px;
+    height: 165px;
+    position: relative;
+}
+
+.primageBorder {
+    border-radius: 14px 14px 0px 0px;
+    border: 1px solid #d8d8d8 !important;
+    box-shadow: 1px 1px 3px 1px #d0d0d0;
+    background: white;
+}
+
+.count-title {
+    color: var(--primary-color) !important;
+}
+
+.card.newBorderAdd .card-body p {
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+.otherAc {padding: 5px 8px;}
+
+.projectHighlight h4 {
+    background: var(--primary-color);
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    padding: 8px 2px;
+    margin-bottom: 0px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px 8px 0px 0px;
+}
+
+.projectHighlight {
+    box-shadow: 1px 1px 10px 1px #b8b8b8;
+    border-radius: 11px;
+    background: #f4f4f4;
+}
+
+
+
+.multipl_txt .nav-tabs .nav-link {
+    border: none;
+}
+
+.multipl_txt .nav-tabs {
+    border: none;
+margin-left: 54px;
+}
+
+.scrollers_btm {
+    position: relative;
+    top: -28px;
+}
+
+.multipl_txt .nav-tabs .nav-link {
+    margin-right: 12px;
+    background: #9a9a9a;
+    color: #dbdbdb !important;
+}
+
+.multipl_txt .nav-tabs .nav-link.active {
+        background: #ff9f00;
+    color: white !important;
+}
+.tab-content.neeTabAjx {
+    margin-top: -19px;
+}
+
+
+
+
+.right_side .nav.nav-pills.flex-column li.nav-item a {
+    color: white !important;
+    border-radius: 0px;
+}
+
+h4.track_title {
+        padding-left: 11px;
+    background: white;
+    padding-bottom: 9px;
+    margin-top: 11px;
+}
+.right_side .nav.nav-pills.flex-column li.nav-item {
+    background: #005bae;
+}
+
+.right_side .nav-pills .nav-link.active {
+    background: #ff9f00;
+}
+
+.stage_txt {
+    text-transform: uppercase;
+    position: absolute;
+    top: -27px;
+    margin-left: auto;
+    right: -45px;
+    background: var(--primary-color);
+    color:white;
+    border-radius: 20px;
+    font-size: 14px !important;
+}
+
+
+span.stage_txt {
+    padding: 6px 14px;
+    font-size: 16px;
+}
+
+.actualProg, .requiredProg {
+    width: 25%;
+    margin: 0px 9px;
+    display: flex;
+    align-items: center;
+}
+
+.newBorderAdd img {
+    background: none !important;
+    height: 54px;
+    padding-bottom: 0px !important;
+    margin-bottom: 0px !important;
+    margin-top: 0px !important;
+    padding-top: 0px !important;
+}
+.newBorderAdd select.kpi-block-select {
+    background: var(--primary-color);
+    font-weight: 500;
+    margin-left: 4px;
+}
+.activitiesSchedules .input-group-text {
+    border: none;
+    background: white !important;
+}
+.Manpower {
+    padding: 7px;
+/*    background: var(--primary-color)
+    color: white;
+    margin: 0px;
+    margin-bottom: 9px;*/
+}
+.heightSetMan {
+    margin-bottom: 0px;
+    height: 505px;
+}
+
+
+
+#page-topbar {
+    z-index: 7 !important;
+}
+.labelTask label {
+    font-size: 13px;
+    margin-bottom: 1px;
+}
+
+.Timeline .form-control:disabled {
+    background: #cacaca !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.Timeline input {
+    border: 1px solid black;
+}
+
+.selectRaise {
+    font-size: 12px !important;
+}
+.Timeline .inputwrapper {
+    position: relative;
+    display: inline-block;
+    width: 32%;
+    margin-right: 11px;
+}
+/*.table .thead-dark th:nth-child(odd) {
+    background: #045DB1 !important;
+}
+*/
+.table .thead-dark th {
+    background: #2DC1FE !important;
+}
+
+
+tr.milestone_based_cls.task_table_list {
+    margin-top: 0px;
+}
+
+tr.milestone_based_cls.task_table_list thead {
+    margin-bottom: 8px;
+}
+
+
+tr.milestone_based_cls thead tr th:first-child {
+    background: #ff000000 !important;
+}
+
+.milestone_based_cls_child {
+    margin-top: 6px;
+}
+
+tr.milestone_based_cls {
+    margin-top: 8px;
+}
+.col-md-12.form-row.invoice_approver_row {
+    align-items: center;
+    padding-left: 0px;
+}
+.popMode .activity_tabs h4 {
+    background: #045db1;
+}
+
+.popMode .product-list li.active .card-header {
+    background: #2dc1fe;
+}
+
+.popMode .card-header {
+    background: #baebff;
+}
+
+
+td.spillsec {
+    display: flex;
+}
+
+td.spillsec .btn {
+    padding: 9px 4px;
+}
+
+.subTask ul li.active {
+    background: #c6eeff !important;
+}
+
+
+#agency_wrapper input {
+    background: white !important;
+    color: black !important;
+}
+
+#agency_wrapper input::placeholder {
+    color: black !important;
+}
+
+
+
+.table .thead-dark th{
+    background: #2DC1FE !important;
+    font-size: 12px;
+    border: none;
+}
+
+.table .thead-dark th {
+    padding: 5px 7px !important;
+}
+
+.table .thead-dark th {
+    padding: 5px 7px !important;
+}
+
+.table .thead-dark th {
+    font-weight: 400;
+}
+p.stepper.submitted {
+    color: #fff !important;
+    background: #0159aa !important;
+    border: 0px;
+}
+p.stepper.invoice-rejected{
+      color: #fff !important;
+    background: #0159aa !important;
+    border: 0px;
+}
+/*invoice*/
+
+.flexRow1 {
+    display: flex;
+    align-items: center;
+}
+
+.flexRow2 p {
+    font-size: 41px;
+    margin-bottom: 0px;
+}
+
+img.submitted-invoice {
+    margin-top: 0px;
+}
+
+.flexRow1 p {
+    margin-bottom: 0px;
+}
+
+.flexRow1 p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.table .thead-dark th {
+    border-right: 2px solid #eeeeee !important;
+}
+
+.table .thead-dark th:last-child {
+    border-right: 0px !important;
+}
+.actualProg .selectTextone {
+    width: 50%;margin-bottom: 0px;font-size: 12px;
+}
+
+.requiredProg .selectTextone {
+    width: 60%;
+    margin-bottom: 0px;
+    font-size: 12px;
+}
+
+.activityBox, .stageConstructProgress, .visualProgree {
+    border: 1.5px solid var(--primary-color);
+    position: relative;
+    margin-top: 17px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.activityBox .card_header span, .stageConstructProgress .card_header span, .visualProgree .card_header span {
+    position: absolute;
+    background: var(--primary-color);
+    color: white;
+    padding: 4px 20px;
+    font-size: 15px;
+    border-radius: 11px;
+    top: -24px;
+    left: 19px;
+    font-weight: 400;
+}
+
+.stageConstructProgress {
+    margin-top: 51px;
+}
+.visualProgree {
+    margin-top: 38px;
+}
+.activeImageSlide {
+    margin-top: 16px;
+}
+.card.heightSetMan {
+    margin-bottom: 0px;
+}
+.chartsVisual .card {
+    margin-bottom: 0px;
+}
+
+.activityBox .card.kpis {
+    margin-bottom: 0px;
+}
+
+/*.bgVisual {
+    content: "";
+    background: var(--primary-color)
+    height: 34px;
+    position: absolute;
+    width: 100%;
+    left: 0px;
+}*/
+
+
+input#activity_status_days {
+    background-image: linear-gradient(0deg,#bfbfbf 2px,rgba(0, 150, 136, 0) 0),linear-gradient(0deg,#aba9a9 1px,transparent 0);
+    /* border: 1px solid #50a5f1 !important; */
+    background: none !important;
+    color: black !important;
+    box-shadow: 0px 1px 3px 1px #c4d0db;
+}
+
+select#activity_status_progress_type {
+    /* border: 1px solid #50a5f1 !important; */
+    background: none !important;
+    color: black !important;
+    box-shadow: 0px 1px 3px 1px #c4d0db;
+}
+.inputStepProject input {
+    box-shadow: 0px 1px 2px 1px #bbbbbb;
+    background: white !important;
+}
+.selectRaise {
+    box-shadow: 0px 1px 2px 1px #bbbbbb;
+    background: white !important;
+}
+/*.card.invoiceViewPt {
+    background: #fafafa;
+    box-shadow: 0px 2px 2px 2px #dedede;
+}
+*/
+
+
+.actualProg .progress-bar.progress-bar-success {
+    background: #b38ce3 !important;
+    font-size: 12px;
+}
+
+.requiredProg .progress-bar.progress-bar-success {
+    background: #f7931e !important ;
+     font-size: 12px;
+}
+
+
+
+
+.projectNewTask hr.Projecthr {
+    position: absolute;
+    top: 10px;
+    margin-top: 0px;
+    left: 0px;
+    width: 100%;
+    margin-left: 0px;
+    margin-bottom: 0px !important;
+}
+
+.projectNewTask .select_tsk {
+    top: 0px;
+    background: #f6f6f6;
+    padding-left: 0px;
+    z-index: 1;
+    padding-right: 7px;
+}
+
+.projectNewTask{
+    position: relative;
+}
+
+#task_activity_modal {
+    background: #f6f6f6;
+}
+
+#task_activity_modal .modal-header i.fa.fa-times {
+    font-size: 12px;
+    position: absolute;
+    top: -11px;
+    right: -6px;
+    height: 24px;
+    width: 24px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#task_activity_modal .modal-header button {
+   opacity: 1;
+   padding: 0px !important;
+   margin: 0px !important;
+}
+
+#task_activity_modal .modal-header {
+    padding: 0px;
+}
+
+
+.datepicker table tr td .active.disabled, .datepicker table tr td.active, .datepicker table tr td.active.disabled:hover, .datepicker table tr td.active:hover, .datepicker table tr td.selected, .datepicker table tr td.selected.disabled, .datepicker table tr td.selected.disabled:hover, .datepicker table tr td.selected:hover, .datepicker table tr td.today, .datepicker table tr td.today.disabled, .datepicker table tr td.today.disabled:hover, .datepicker table tr td.today:hover {
+    background: #0159aa !important;
+}
+body[data-layout=horizontal] .page-content {
+   
+    background: #f8f8fb;
+}
